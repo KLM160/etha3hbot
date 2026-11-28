@@ -24,9 +24,9 @@
         {
             "id": "t6",
             "text": "درس الكسور",
-            "completed": false,
+            "completed": true,
             "created_at": "2026-11-28",
-            "done_at": null
+            "done_at": "2026-11-28"
         },
         {
             "id": "t7",
