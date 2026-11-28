@@ -38,9 +38,9 @@
         {
             "id": "t8",
             "text": "ربط المؤمنون",
-            "completed": false,
+            "completed": true,
             "created_at": "2026-11-28",
-            "done_at": null
+            "done_at": "2026-11-28"
         }
     ],
     "ratings": {
