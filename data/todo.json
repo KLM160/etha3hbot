@@ -60,7 +60,13 @@
         "2026-11-28": 20,
         "2026-11-29": 15
     },
-    "monthly_archive": {},
+    "monthly_archive": {
+        "2026-11": {
+            "total_score": 440,
+            "max_score": 580,
+            "days_count": 29
+        }
+    },
     "done_stats": {
         "2026-11-01": 4,
         "2026-11-02": 4,
