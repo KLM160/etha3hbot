@@ -17,9 +17,9 @@
         {
             "id": "t3",
             "text": "جزء غافر",
-            "completed": false,
+            "completed": true,
             "created_at": "2026-12-01",
-            "done_at": null
+            "done_at": "2026-12-01"
         },
         {
             "id": "t5",
