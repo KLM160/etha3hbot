@@ -90,6 +90,19 @@
                 }
             ],
             "created": "2026-11-28"
+        },
+        "i1796145887669": {
+            "title": "الجذور",
+            "category": "quant",
+            "files": [
+                {
+                    "file_id": "BQACAgQAAxkBAAIGvmsPAtXvfe5wshqRYKpC-8pcX9jCAAJ-HQACmxd5UK3_QnRbwoA2PQQ",
+                    "type": "document",
+                    "text": null,
+                    "caption": null
+                }
+            ],
+            "created": "2026-12-01"
         }
     },
     "mock_tests": [],
