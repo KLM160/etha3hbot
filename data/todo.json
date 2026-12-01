@@ -31,9 +31,9 @@
         {
             "id": "t6",
             "text": "تمرين على درس الجذور",
-            "completed": false,
+            "completed": true,
             "created_at": "2026-12-01",
-            "done_at": null
+            "done_at": "2026-12-01"
         },
         {
             "id": "t7",
