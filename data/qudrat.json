@@ -103,6 +103,19 @@
                 }
             ],
             "created": "2026-12-01"
+        },
+        "i1796157990305": {
+            "title": "الأسبوع الثالث",
+            "category": "quant",
+            "files": [
+                {
+                    "file_id": "BQACAgQAAxkBAAIGxWsPMhfsP2iT0wFoaxcZIcoOGcwBAAIDHgACmxd5UDEqD4cPgrEYPQQ",
+                    "type": "document",
+                    "text": null,
+                    "caption": null
+                }
+            ],
+            "created": "2026-12-01"
         }
     },
     "mock_tests": [],
