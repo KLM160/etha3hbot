@@ -1,13 +1,6 @@
 {
     "tasks": [
         {
-            "id": "t3",
-            "text": "٦ اوجه اتقان",
-            "completed": false,
-            "created_at": "2026-12-02",
-            "done_at": null
-        },
-        {
             "id": "t5",
             "text": "جزء فصلت",
             "completed": false,
