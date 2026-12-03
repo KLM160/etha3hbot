@@ -1,5 +1,69 @@
 {
-    "tasks": [],
+    "tasks": [
+        {
+            "id": "t1",
+            "text": "ربط الشعراء",
+            "completed": false,
+            "created_at": "2026-12-04",
+            "done_at": null
+        },
+        {
+            "id": "t2",
+            "text": "جزء الإسراء",
+            "completed": false,
+            "created_at": "2026-12-04",
+            "done_at": null
+        },
+        {
+            "id": "t3",
+            "text": "اتقان الشعراء والنمل",
+            "completed": false,
+            "created_at": "2026-12-04",
+            "done_at": null
+        },
+        {
+            "id": "t4",
+            "text": "تمرين على درس الأسس",
+            "completed": false,
+            "created_at": "2026-12-04",
+            "done_at": null
+        },
+        {
+            "id": "t5",
+            "text": "درس السرعة والزمن",
+            "completed": false,
+            "created_at": "2026-12-04",
+            "done_at": null
+        },
+        {
+            "id": "t6",
+            "text": "تمرين على السرعة والزمن",
+            "completed": false,
+            "created_at": "2026-12-04",
+            "done_at": null
+        },
+        {
+            "id": "t7",
+            "text": "مراجعة ال ٣ أبواب",
+            "completed": false,
+            "created_at": "2026-12-04",
+            "done_at": null
+        },
+        {
+            "id": "t8",
+            "text": "مذاكرة كيمياء",
+            "completed": false,
+            "created_at": "2026-12-04",
+            "done_at": null
+        },
+        {
+            "id": "t9",
+            "text": "بحث الكفايات",
+            "completed": false,
+            "created_at": "2026-12-04",
+            "done_at": null
+        }
+    ],
     "ratings": {
         "2026-11-01": 20,
         "2026-11-02": 20,
