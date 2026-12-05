@@ -31,9 +31,9 @@
         {
             "id": "t5",
             "text": "حل الرياضيات",
-            "completed": false,
+            "completed": true,
             "created_at": "2026-12-05",
-            "done_at": null
+            "done_at": "2026-12-05"
         },
         {
             "id": "t6",
