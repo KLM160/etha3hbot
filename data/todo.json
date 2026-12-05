@@ -1,5 +1,55 @@
 {
-    "tasks": [],
+    "tasks": [
+        {
+            "id": "t1",
+            "text": "ربط الشعراء",
+            "completed": false,
+            "created_at": "2026-12-05",
+            "done_at": null
+        },
+        {
+            "id": "t2",
+            "text": "جزء الكهف",
+            "completed": false,
+            "created_at": "2026-12-05",
+            "done_at": null
+        },
+        {
+            "id": "t3",
+            "text": "الوحدة ٣ كيمياء",
+            "completed": false,
+            "created_at": "2026-12-05",
+            "done_at": null
+        },
+        {
+            "id": "t4",
+            "text": "بحث الكفايات",
+            "completed": false,
+            "created_at": "2026-12-05",
+            "done_at": null
+        },
+        {
+            "id": "t5",
+            "text": "حل الرياضيات",
+            "completed": false,
+            "created_at": "2026-12-05",
+            "done_at": null
+        },
+        {
+            "id": "t6",
+            "text": "تدريب السرعة والزمن",
+            "completed": false,
+            "created_at": "2026-12-05",
+            "done_at": null
+        },
+        {
+            "id": "t7",
+            "text": "تدريب الأسس",
+            "completed": false,
+            "created_at": "2026-12-05",
+            "done_at": null
+        }
+    ],
     "ratings": {
         "2026-11-01": 20,
         "2026-11-02": 20,
