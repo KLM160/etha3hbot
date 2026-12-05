@@ -1,13 +1,6 @@
 {
     "tasks": [
         {
-            "id": "t1",
-            "text": "ربط الشعراء",
-            "completed": true,
-            "created_at": "2026-12-05",
-            "done_at": "2026-12-05"
-        },
-        {
             "id": "t2",
             "text": "جزء الكهف",
             "completed": false,
@@ -22,39 +15,11 @@
             "done_at": null
         },
         {
-            "id": "t4",
-            "text": "بحث الكفايات",
-            "completed": true,
-            "created_at": "2026-12-05",
-            "done_at": "2026-12-05"
-        },
-        {
-            "id": "t5",
-            "text": "حل الرياضيات",
-            "completed": true,
-            "created_at": "2026-12-05",
-            "done_at": "2026-12-05"
-        },
-        {
             "id": "t6",
             "text": "تدريب السرعة والزمن",
             "completed": false,
             "created_at": "2026-12-05",
             "done_at": null
-        },
-        {
-            "id": "t7",
-            "text": "تدريب الأسس",
-            "completed": true,
-            "created_at": "2026-12-05",
-            "done_at": "2026-12-05"
-        },
-        {
-            "id": "t8",
-            "text": "جزء الأحقاف",
-            "completed": true,
-            "created_at": "2026-12-05",
-            "done_at": "2026-12-05"
         },
         {
             "id": "t9",
@@ -136,7 +101,7 @@
         "2026-12-02": 4,
         "2026-12-03": 4,
         "2026-12-04": 4,
-        "2026-12-05": 1
+        "2026-12-05": 6
     },
     "last_cleanup": "2026-12-05"
 }
