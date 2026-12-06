@@ -3,9 +3,9 @@
         {
             "id": "t1",
             "text": "ربط الشعراء والنمل",
-            "completed": false,
+            "completed": true,
             "created_at": "2026-12-06",
-            "done_at": null
+            "done_at": "2026-12-06"
         },
         {
             "id": "t2",
