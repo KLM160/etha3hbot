@@ -1,13 +1,5 @@
 {
-    "tasks": [
-        {
-            "id": "t9",
-            "text": "اتقان النمل",
-            "completed": false,
-            "created_at": "2026-12-05",
-            "done_at": null
-        }
-    ],
+    "tasks": [],
     "ratings": {
         "2026-11-01": 20,
         "2026-11-02": 20,
