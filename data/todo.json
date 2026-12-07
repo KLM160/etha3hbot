@@ -1,13 +1,6 @@
 {
     "tasks": [
         {
-            "id": "t2",
-            "text": "جزء الأنبياء",
-            "completed": false,
-            "created_at": "2026-12-06",
-            "done_at": null
-        },
-        {
             "id": "t3",
             "text": "اتقان النمل والقصص",
             "completed": false,
