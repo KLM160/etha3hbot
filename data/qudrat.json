@@ -12,19 +12,6 @@
                 }
             ],
             "created": "2026-11-21"
-        },
-        "i1796457041924": {
-            "title": "السرعة",
-            "category": "quant",
-            "files": [
-                {
-                    "file_id": "BQACAgQAAxkBAAIG4msTwjwQxl50h0_fDZTQgVwGVWbmAALJIgACktGhUHHOQl6UGELrPQQ",
-                    "type": "document",
-                    "text": null,
-                    "caption": null
-                }
-            ],
-            "created": "2026-12-05"
         }
     },
     "mock_tests": [],
