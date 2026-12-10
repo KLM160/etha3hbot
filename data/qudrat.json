@@ -12,6 +12,19 @@
                 }
             ],
             "created": "2026-12-10"
+        },
+        "i1796917247688": {
+            "title": "الأسبوع الرابع",
+            "category": "quant",
+            "files": [
+                {
+                    "file_id": "BQACAgQAAxkBAAIHFGsax_J211Pl_nsdjvCEhy_zljJ8AALvIQAC45_ZUNTNUqhIJ474PQQ",
+                    "type": "document",
+                    "text": null,
+                    "caption": null
+                }
+            ],
+            "created": "2026-12-10"
         }
     },
     "mock_tests": [],
