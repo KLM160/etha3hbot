@@ -22,13 +22,6 @@
             "done_at": "2026-12-10"
         },
         {
-            "id": "t4",
-            "text": "مراجعة ال 3 أبواب",
-            "completed": false,
-            "created_at": "2026-12-10",
-            "done_at": null
-        },
-        {
             "id": "t5",
             "text": "١٠ أقسام لفظي",
             "completed": false,
