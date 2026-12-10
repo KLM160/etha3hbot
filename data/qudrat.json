@@ -142,19 +142,6 @@
                 }
             ],
             "created": "2026-12-05"
-        },
-        "i1796838468818": {
-            "title": "ملخص القوانين",
-            "category": "quant",
-            "files": [
-                {
-                    "file_id": "BQACAgQAAxkBAAIHA2sZlDeRF7BiNsm705NNnA3Z_GisAAJDLQAC45_JUPsURJ8AAe2FIz0E",
-                    "type": "document",
-                    "text": null,
-                    "caption": null
-                }
-            ],
-            "created": "2026-12-09"
         }
     },
     "mock_tests": [],
