@@ -1,5 +1,62 @@
 {
-    "tasks": [],
+    "tasks": [
+        {
+            "id": "t1",
+            "text": "تمرين",
+            "completed": false,
+            "created_at": "2026-12-11",
+            "done_at": null
+        },
+        {
+            "id": "t2",
+            "text": "نماذج فيزياء",
+            "completed": false,
+            "created_at": "2026-12-11",
+            "done_at": null
+        },
+        {
+            "id": "t3",
+            "text": "بحث الكيمياء",
+            "completed": false,
+            "created_at": "2026-12-11",
+            "done_at": null
+        },
+        {
+            "id": "t4",
+            "text": "٥ أقسام ايهاب",
+            "completed": false,
+            "created_at": "2026-12-11",
+            "done_at": null
+        },
+        {
+            "id": "t5",
+            "text": "مراجعة ال٣ أبواب",
+            "completed": false,
+            "created_at": "2026-12-11",
+            "done_at": null
+        },
+        {
+            "id": "t6",
+            "text": "جزء الذاريات",
+            "completed": false,
+            "created_at": "2026-12-11",
+            "done_at": null
+        },
+        {
+            "id": "t7",
+            "text": "٥ أقسام ايهاب",
+            "completed": false,
+            "created_at": "2026-12-11",
+            "done_at": null
+        },
+        {
+            "id": "t8",
+            "text": "٥ أقسام ايهاب",
+            "completed": false,
+            "created_at": "2026-12-11",
+            "done_at": null
+        }
+    ],
     "ratings": {
         "2026-11-01": 20,
         "2026-11-02": 20,
