@@ -17,9 +17,9 @@
         {
             "id": "t3",
             "text": "الباب الرابع",
-            "completed": false,
+            "completed": true,
             "created_at": "2026-12-12",
-            "done_at": null
+            "done_at": "2026-12-12"
         },
         {
             "id": "t4",
