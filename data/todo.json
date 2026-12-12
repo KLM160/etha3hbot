@@ -1,5 +1,48 @@
 {
-    "tasks": [],
+    "tasks": [
+        {
+            "id": "t1",
+            "text": "جزء المجادلة",
+            "completed": false,
+            "created_at": "2026-12-12",
+            "done_at": null
+        },
+        {
+            "id": "t2",
+            "text": "الباب الأول",
+            "completed": false,
+            "created_at": "2026-12-12",
+            "done_at": null
+        },
+        {
+            "id": "t3",
+            "text": "الباب الرابع",
+            "completed": false,
+            "created_at": "2026-12-12",
+            "done_at": null
+        },
+        {
+            "id": "t4",
+            "text": "مذاكرة لفظي",
+            "completed": false,
+            "created_at": "2026-12-12",
+            "done_at": null
+        },
+        {
+            "id": "t5",
+            "text": "درس النسبة",
+            "completed": false,
+            "created_at": "2026-12-12",
+            "done_at": null
+        },
+        {
+            "id": "t6",
+            "text": "مذاكرة فيزياء",
+            "completed": false,
+            "created_at": "2026-12-12",
+            "done_at": null
+        }
+    ],
     "ratings": {
         "2026-11-01": 20,
         "2026-11-02": 20,
