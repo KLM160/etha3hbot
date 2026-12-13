@@ -1,5 +1,27 @@
 {
-    "tasks": [],
+    "tasks": [
+        {
+            "id": "t1",
+            "text": "ربط",
+            "completed": false,
+            "created_at": "2026-12-13",
+            "done_at": null
+        },
+        {
+            "id": "t2",
+            "text": "تاريخ",
+            "completed": false,
+            "created_at": "2026-12-13",
+            "done_at": null
+        },
+        {
+            "id": "t3",
+            "text": "اخطائي",
+            "completed": false,
+            "created_at": "2026-12-13",
+            "done_at": null
+        }
+    ],
     "ratings": {
         "2026-11-01": 20,
         "2026-11-02": 20,
