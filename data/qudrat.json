@@ -25,6 +25,19 @@
                 }
             ],
             "created": "2026-12-10"
+        },
+        "i1797608264769": {
+            "title": "النسبة",
+            "category": "quant",
+            "files": [
+                {
+                    "file_id": "BQACAgQAAxkBAAIHPmslUz84SBVnqvgvNbwuNJIIP2u2AALTHwACZI4pUUN24QigCslFPQQ",
+                    "type": "document",
+                    "text": null,
+                    "caption": null
+                }
+            ],
+            "created": "2026-12-18"
         }
     },
     "mock_tests": [],
