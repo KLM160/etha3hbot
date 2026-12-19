@@ -38,6 +38,19 @@
                 }
             ],
             "created": "2026-12-18"
+        },
+        "i1797665383390": {
+            "title": "طردي",
+            "category": "quant",
+            "files": [
+                {
+                    "file_id": "BQACAgQAAxkBAAIHRGsmMmEDdUkqEBXMVArdOisHJ4siAAJMIAACZI4xUaSY2IwT2D0aPQQ",
+                    "type": "document",
+                    "text": null,
+                    "caption": null
+                }
+            ],
+            "created": "2026-12-19"
         }
     },
     "mock_tests": [],
