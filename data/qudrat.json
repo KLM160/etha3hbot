@@ -51,6 +51,25 @@
                 }
             ],
             "created": "2026-12-19"
+        },
+        "i1797825072777": {
+            "title": "الربح",
+            "category": "quant",
+            "files": [
+                {
+                    "file_id": "BQACAgQAAxkBAAIHUWsooimV6gyec9iFHc6ar9Mk69vBAAIkIgACDXtJUcnfkedUbHpgPQQ",
+                    "type": "document",
+                    "text": null,
+                    "caption": null
+                },
+                {
+                    "file_id": "BQACAgQAAxkBAAIHUmsooinP4Jg1wDBXdfZf2PIIp3FxAAIlIgACDXtJUZJbYEVEg8_aPQQ",
+                    "type": "document",
+                    "text": null,
+                    "caption": null
+                }
+            ],
+            "created": "2026-12-21"
         }
     },
     "mock_tests": [],
