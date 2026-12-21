@@ -1,13 +1,6 @@
 {
     "tasks": [
         {
-            "id": "t1",
-            "text": "جزء الإسراء",
-            "completed": false,
-            "created_at": "2026-12-19",
-            "done_at": null
-        },
-        {
             "id": "t2",
             "text": "بحث الكفايات",
             "completed": false,
