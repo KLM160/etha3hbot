@@ -1,13 +1,6 @@
 {
     "tasks": [
         {
-            "id": "t2",
-            "text": "بحث الكفايات",
-            "completed": false,
-            "created_at": "2026-12-19",
-            "done_at": null
-        },
-        {
             "id": "t3",
             "text": "جسون الاختبارات",
             "completed": false,
