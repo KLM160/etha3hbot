@@ -17,9 +17,9 @@
         {
             "id": "t3",
             "text": "ربط",
-            "completed": false,
+            "completed": true,
             "created_at": "2026-12-27",
-            "done_at": null
+            "done_at": "2026-12-27"
         },
         {
             "id": "t4",
