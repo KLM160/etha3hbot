@@ -1,5 +1,55 @@
 {
-    "tasks": [],
+    "tasks": [
+        {
+            "id": "t1",
+            "text": "ربط",
+            "completed": false,
+            "created_at": "2026-12-28",
+            "done_at": null
+        },
+        {
+            "id": "t2",
+            "text": "اتقان",
+            "completed": false,
+            "created_at": "2026-12-28",
+            "done_at": null
+        },
+        {
+            "id": "t3",
+            "text": "الوحدة ٥",
+            "completed": false,
+            "created_at": "2026-12-28",
+            "done_at": null
+        },
+        {
+            "id": "t4",
+            "text": "الوحدة ٦",
+            "completed": false,
+            "created_at": "2026-12-28",
+            "done_at": null
+        },
+        {
+            "id": "t5",
+            "text": "باب النسبة",
+            "completed": false,
+            "created_at": "2026-12-28",
+            "done_at": null
+        },
+        {
+            "id": "t6",
+            "text": "المراجعة",
+            "completed": false,
+            "created_at": "2026-12-28",
+            "done_at": null
+        },
+        {
+            "id": "t7",
+            "text": "كيمياء",
+            "completed": false,
+            "created_at": "2026-12-28",
+            "done_at": null
+        }
+    ],
     "ratings": {
         "2026-11-01": 20,
         "2026-11-02": 20,
