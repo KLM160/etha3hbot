@@ -96,6 +96,19 @@
                 }
             ],
             "created": "2026-12-27"
+        },
+        "i1798440219939": {
+            "title": "دروب 4",
+            "category": "quant",
+            "files": [
+                {
+                    "file_id": "BQACAgQAAxkBAAIHd2syBROBTTqxtcyAyInP8LCzP-fcAAI0IAAC_wSQUc-O6RZuV_eVPQQ",
+                    "type": "document",
+                    "text": null,
+                    "caption": null
+                }
+            ],
+            "created": "2026-12-28"
         }
     },
     "mock_tests": [],
