@@ -67,6 +67,11 @@
             "total_score": 455,
             "max_score": 600,
             "days_count": 30
+        },
+        "2026-12": {
+            "total_score": 408,
+            "max_score": 600,
+            "days_count": 30
         }
     },
     "done_stats": {
