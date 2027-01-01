@@ -10,9 +10,9 @@
         {
             "id": "t2",
             "text": "ورد",
-            "completed": false,
+            "completed": true,
             "created_at": "2027-01-01",
-            "done_at": null
+            "done_at": "2027-01-01"
         },
         {
             "id": "t3",
