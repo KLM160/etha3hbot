@@ -1,5 +1,41 @@
 {
-    "tasks": [],
+    "tasks": [
+        {
+            "id": "t1",
+            "text": "تمرين",
+            "completed": false,
+            "created_at": "2027-01-01",
+            "done_at": null
+        },
+        {
+            "id": "t2",
+            "text": "ورد",
+            "completed": false,
+            "created_at": "2027-01-01",
+            "done_at": null
+        },
+        {
+            "id": "t3",
+            "text": "مراجعة كيمياء",
+            "completed": false,
+            "created_at": "2027-01-01",
+            "done_at": null
+        },
+        {
+            "id": "t4",
+            "text": "مراجعة فيزياء",
+            "completed": false,
+            "created_at": "2027-01-01",
+            "done_at": null
+        },
+        {
+            "id": "t5",
+            "text": "وحدات الكفايات",
+            "completed": false,
+            "created_at": "2027-01-01",
+            "done_at": null
+        }
+    ],
     "ratings": {
         "2026-11-01": 20,
         "2026-11-02": 20,
